@@ -1,8 +1,8 @@
 {
   "schema_version": "1.0",
-  "generated_at": "2026-12-08T06:27:38.409462+00:00",
-  "universe": "NIFTY500",
-  "stock_count": 228,
+  "generated_at": "2026-12-08T12:11:23.935959+00:00",
+  "universe": "NSE_ALL_CHUNKED",
+  "stock_count": 271,
   "data_source": "yfinance (Yahoo Finance, unofficial)",
   "disclaimer": "Fundamental research data only, not investment advice. Scores and fair-value estimates are model outputs from limited public data. See README for methodology.",
   "stocks": {
@@ -1775,10 +1775,10 @@
       "company_name": "Zensar Technologies Limited",
       "sector": "Technology",
       "industry": "Information Technology Services",
-      "price": 582.35,
+      "price": 586.05,
       "ratios": {
-        "pe": 17.0527,
-        "pb": 2.7305,
+        "pe": 17.1611,
+        "pb": 2.7479,
         "roe_pct": 17.15,
         "debt_to_equity": 1.325,
         "profit_margin_pct": 13.13
@@ -1793,13 +1793,13 @@
       "valuation": {
         "dcf_fair_value": 716.43,
         "graham_number": 404.81,
-        "blended_fair_value": 861.38,
-        "estimated_upside_pct": 47.9,
+        "blended_fair_value": 560.62,
+        "estimated_upside_pct": -4.3,
         "valuation_models_used": 2
       },
       "fundamental_score": {
-        "total": 68,
-        "rating": "🟢 BUY",
+        "total": 56,
+        "rating": "🟡 HOLD",
         "pillars": {
           "valuation": 14,
           "profitability": 13,
@@ -1808,7 +1808,6 @@
           "valuation_upside": 6
         },
         "key_notes": [
-          "Trading below sector median PE",
           "Attractive PEG ratio",
           "Strong ROE (17.1%)",
           "Healthy net margin (13.1%)",
@@ -1816,8 +1815,8 @@
           "Positive YoY revenue growth (11.5%)"
         ]
       },
-      "source": "batch",
-      "updated_at": "2026-12-08T06:27:38.400274+00:00"
+      "source": "scheduled_chunk",
+      "updated_at": "2026-12-08T12:11:23.934852+00:00"
     },
     "EXIDEIND": {
       "symbol": "EXIDEIND",
@@ -3340,10 +3339,10 @@
       "company_name": "Wipro Limited",
       "sector": "Technology",
       "industry": "Information Technology Services",
-      "price": 202.43,
+      "price": 202.36,
       "ratios": {
-        "pe": 15.9018,
-        "pb": 2.5197,
+        "pe": 15.8963,
+        "pb": 2.5188,
         "roe_pct": 15.94,
         "debt_to_equity": 27.753,
         "profit_margin_pct": 13.58
@@ -3358,13 +3357,13 @@
       "valuation": {
         "dcf_fair_value": 279.34,
         "graham_number": 151.7,
-        "blended_fair_value": 325.67,
-        "estimated_upside_pct": 60.9,
+        "blended_fair_value": 215.52,
+        "estimated_upside_pct": 6.5,
         "valuation_models_used": 2
       },
       "fundamental_score": {
-        "total": 60,
-        "rating": "🟢 BUY",
+        "total": 48,
+        "rating": "🟡 HOLD",
         "pillars": {
           "valuation": 9,
           "profitability": 13,
@@ -3373,16 +3372,14 @@
           "valuation_upside": 6
         },
         "key_notes": [
-          "Trading below sector median PE",
           "Strong ROE (15.9%)",
           "Healthy net margin (13.6%)",
           "Very low debt",
-          "Strong liquidity position",
-          "Significant estimated undervaluation (~61%)"
+          "Strong liquidity position"
         ]
       },
-      "source": "batch",
-      "updated_at": "2026-12-08T06:27:38.401801+00:00"
+      "source": "scheduled_chunk",
+      "updated_at": "2026-12-08T12:11:23.932578+00:00"
     },
     "MARICO": {
       "symbol": "MARICO",
@@ -3487,10 +3484,10 @@
       "company_name": "Zee Entertainment Enterprises Limited",
       "sector": "Communication Services",
       "industry": "Broadcasting",
-      "price": 68.64,
+      "price": 68.75,
       "ratios": {
-        "pe": 36.7059,
-        "pb": 0.5317,
+        "pe": 37.5683,
+        "pb": 0.5326,
         "roe_pct": 1.43,
         "debt_to_equity": 0.523,
         "profit_margin_pct": 2.1
@@ -3504,14 +3501,14 @@
       },
       "valuation": {
         "dcf_fair_value": 134.79,
-        "graham_number": 73.7,
-        "blended_fair_value": 127.45,
-        "estimated_upside_pct": 85.7,
+        "graham_number": 72.91,
+        "blended_fair_value": 103.85,
+        "estimated_upside_pct": 51.1,
         "valuation_models_used": 2
       },
       "fundamental_score": {
-        "total": 60,
-        "rating": "🟢 BUY",
+        "total": 55,
+        "rating": "🟡 HOLD",
         "pillars": {
           "valuation": 12,
           "profitability": 0,
@@ -3525,11 +3522,11 @@
           "Manageable debt level",
           "Strong liquidity position",
           "Positive YoY revenue growth (13.0%)",
-          "Significant estimated undervaluation (~86%)"
+          "Significant estimated undervaluation (~51%)"
         ]
       },
-      "source": "batch",
-      "updated_at": "2026-12-08T06:27:38.401942+00:00"
+      "source": "scheduled_chunk",
+      "updated_at": "2026-12-08T12:11:23.934408+00:00"
     },
     "KOTAKBANK": {
       "symbol": "KOTAKBANK",
@@ -5476,10 +5473,10 @@
       "company_name": "Welspun Corp Limited",
       "sector": "Basic Materials",
       "industry": "Steel",
-      "price": 2356.6,
+      "price": 2367.6,
       "ratios": {
-        "pe": 26.2603,
-        "pb": 5.8511,
+        "pe": 25.5901,
+        "pb": 5.8784,
         "roe_pct": 24.48,
         "debt_to_equity": 9.947,
         "profit_margin_pct": 13.48
@@ -5493,9 +5490,9 @@
       },
       "valuation": {
         "dcf_fair_value": 626.41,
-        "graham_number": 901.79,
-        "blended_fair_value": 1254.83,
-        "estimated_upside_pct": -46.8,
+        "graham_number": 915.66,
+        "blended_fair_value": 771.03,
+        "estimated_upside_pct": -67.4,
         "valuation_models_used": 2
       },
       "fundamental_score": {
@@ -5514,11 +5511,11 @@
           "Healthy net margin (13.5%)",
           "Very low debt",
           "Positive YoY earnings growth (13.2%)",
-          "Appears overvalued vs blended intrinsic estimate (~-47%)"
+          "Appears overvalued vs blended intrinsic estimate (~-67%)"
         ]
       },
-      "source": "batch",
-      "updated_at": "2026-12-08T06:27:38.404008+00:00"
+      "source": "scheduled_chunk",
+      "updated_at": "2026-12-08T12:11:23.931081+00:00"
     },
     "MANKIND": {
       "symbol": "MANKIND",
@@ -7072,10 +7069,10 @@
       "company_name": "Whirlpool of India Limited",
       "sector": "Consumer Cyclical",
       "industry": "Furnishings, Fixtures & Appliances",
-      "price": 813.85,
+      "price": 808.7,
       "ratios": {
-        "pe": 44.6434,
-        "pb": 2.4406,
+        "pe": 43.7135,
+        "pb": 2.4251,
         "roe_pct": 5.64,
         "debt_to_equity": 7.748,
         "profit_margin_pct": 2.74
@@ -7089,14 +7086,14 @@
       },
       "valuation": {
         "dcf_fair_value": 256.94,
-        "graham_number": 369.84,
-        "blended_fair_value": 846.55,
-        "estimated_upside_pct": 4.0,
+        "graham_number": 372.57,
+        "blended_fair_value": 314.75,
+        "estimated_upside_pct": -61.1,
         "valuation_models_used": 2
       },
       "fundamental_score": {
-        "total": 47,
-        "rating": "🟡 HOLD",
+        "total": 36,
+        "rating": "🟠 WEAK",
         "pillars": {
           "valuation": 4,
           "profitability": 0,
@@ -7107,11 +7104,12 @@
         "key_notes": [
           "Very low debt",
           "Strong liquidity position",
-          "Positive YoY revenue growth (13.7%)"
+          "Positive YoY revenue growth (13.7%)",
+          "Appears overvalued vs blended intrinsic estimate (~-61%)"
         ]
       },
-      "source": "batch",
-      "updated_at": "2026-12-08T06:27:38.405546+00:00"
+      "source": "scheduled_chunk",
+      "updated_at": "2026-12-08T12:11:23.932000+00:00"
     },
     "ASIANPAINT": {
       "symbol": "ASIANPAINT",
@@ -10840,10 +10838,10 @@
       "company_name": "Westlife Foodworld Limited",
       "sector": "Consumer Cyclical",
       "industry": "Restaurants",
-      "price": 647.45,
+      "price": 649.85,
       "ratios": {
-        "pe": 4980.385,
-        "pb": 16.6864,
+        "pe": 4998.846,
+        "pb": 16.7483,
         "roe_pct": 0.32,
         "debt_to_equity": 314.56,
         "profit_margin_pct": 0.07
@@ -10858,8 +10856,8 @@
       "valuation": {
         "dcf_fair_value": 20.28,
         "graham_number": 10.65,
-        "blended_fair_value": 83.06,
-        "estimated_upside_pct": -87.2,
+        "blended_fair_value": 10.65,
+        "estimated_upside_pct": -98.4,
         "valuation_models_used": 1
       },
       "fundamental_score": {
@@ -10873,14 +10871,13 @@
           "valuation_upside": 0
         },
         "key_notes": [
-          "Trading above sector median PE",
           "High leverage",
           "Positive YoY revenue growth (16.3%)",
-          "Appears overvalued vs blended intrinsic estimate (~-87%)"
+          "Appears overvalued vs blended intrinsic estimate (~-98%)"
         ]
       },
-      "source": "batch",
-      "updated_at": "2026-12-08T06:27:38.409397+00:00"
+      "source": "scheduled_chunk",
+      "updated_at": "2026-12-08T12:11:23.931674+00:00"
     },
     "DEVYANI": {
       "symbol": "DEVYANI",
@@ -11018,6 +11015,2036 @@
       },
       "source": "manual_search",
       "updated_at": "2026-07-17T15:32:18.783176+00:00"
+    },
+    "WEALTH": {
+      "symbol": "WEALTH",
+      "company_name": "Wealth First Portfolio Managers Limited",
+      "sector": "Financial Services",
+      "industry": "Capital Markets",
+      "price": 857.05,
+      "ratios": {
+        "pe": 32.662,
+        "pb": 5.5307,
+        "roe_pct": 16.45,
+        "debt_to_equity": null,
+        "profit_margin_pct": 45.69
+      },
+      "growth": {
+        "revenue_cagr_pct": null,
+        "net_income_cagr_pct": null,
+        "margin_trend": "unknown",
+        "revenue_growth_consistency_pct": null,
+        "years_of_data": 0
+      },
+      "valuation": {
+        "dcf_fair_value": 1315.99,
+        "graham_number": 302.47,
+        "blended_fair_value": 809.23,
+        "estimated_upside_pct": -5.6,
+        "valuation_models_used": 2
+      },
+      "fundamental_score": {
+        "total": 24,
+        "rating": "🔴 AVOID",
+        "pillars": {
+          "valuation": 0,
+          "profitability": 18,
+          "stability": 0,
+          "growth": 0,
+          "valuation_upside": 6
+        },
+        "key_notes": [
+          "Strong ROE (16.5%)",
+          "High net margin (45.7%)"
+        ]
+      },
+      "source": "scheduled_chunk",
+      "updated_at": "2026-12-08T12:11:23.930603+00:00"
+    },
+    "WEBELSOLAR": {
+      "symbol": "WEBELSOLAR",
+      "company_name": "Websol Energy System Limited",
+      "sector": "Technology",
+      "industry": "Solar",
+      "price": 76.98,
+      "ratios": {
+        "pe": 9.732,
+        "pb": 4.296,
+        "roe_pct": 59.49,
+        "debt_to_equity": 1.605,
+        "profit_margin_pct": 24.89
+      },
+      "growth": {
+        "revenue_cagr_pct": null,
+        "net_income_cagr_pct": null,
+        "margin_trend": "unknown",
+        "revenue_growth_consistency_pct": null,
+        "years_of_data": 0
+      },
+      "valuation": {
+        "dcf_fair_value": 36.6,
+        "graham_number": 56.47,
+        "blended_fair_value": 46.53,
+        "estimated_upside_pct": -39.6,
+        "valuation_models_used": 2
+      },
+      "fundamental_score": {
+        "total": 66,
+        "rating": "🟢 BUY",
+        "pillars": {
+          "valuation": 13,
+          "profitability": 20,
+          "stability": 8,
+          "growth": 25,
+          "valuation_upside": 0
+        },
+        "key_notes": [
+          "Attractive PEG ratio",
+          "Excellent ROE (59.5%)",
+          "High net margin (24.9%)",
+          "High leverage",
+          "Strong liquidity position",
+          "Positive YoY revenue growth (114.6%)"
+        ]
+      },
+      "source": "scheduled_chunk",
+      "updated_at": "2026-12-08T12:11:23.930740+00:00"
+    },
+    "WEIZMANIND": {
+      "symbol": "WEIZMANIND",
+      "company_name": "Weizmann Limited",
+      "sector": "Consumer Cyclical",
+      "industry": "Textile Manufacturing",
+      "price": 65.24,
+      "ratios": {
+        "pe": 20.7771,
+        "pb": 1.5075,
+        "roe_pct": 7.43,
+        "debt_to_equity": 10.45,
+        "profit_margin_pct": 3.82
+      },
+      "growth": {
+        "revenue_cagr_pct": null,
+        "net_income_cagr_pct": null,
+        "margin_trend": "unknown",
+        "revenue_growth_consistency_pct": null,
+        "years_of_data": 0
+      },
+      "valuation": {
+        "dcf_fair_value": 83.94,
+        "graham_number": 55.29,
+        "blended_fair_value": 69.61,
+        "estimated_upside_pct": 6.7,
+        "valuation_models_used": 2
+      },
+      "fundamental_score": {
+        "total": 30,
+        "rating": "🟠 WEAK",
+        "pillars": {
+          "valuation": 9,
+          "profitability": 0,
+          "stability": 15,
+          "growth": 0,
+          "valuation_upside": 6
+        },
+        "key_notes": [
+          "Very low debt"
+        ]
+      },
+      "source": "scheduled_chunk",
+      "updated_at": "2026-12-08T12:11:23.930863+00:00"
+    },
+    "WEL": {
+      "symbol": "WEL",
+      "company_name": "Wonder Electricals Limited",
+      "sector": "Consumer Cyclical",
+      "industry": "Furnishings, Fixtures & Appliances",
+      "price": 87.55,
+      "ratios": {
+        "pe": 96.2088,
+        "pb": 13.9522,
+        "roe_pct": 11.65,
+        "debt_to_equity": 115.033,
+        "profit_margin_pct": 1.57
+      },
+      "growth": {
+        "revenue_cagr_pct": null,
+        "net_income_cagr_pct": null,
+        "margin_trend": "unknown",
+        "revenue_growth_consistency_pct": null,
+        "years_of_data": 0
+      },
+      "valuation": {
+        "dcf_fair_value": 15.39,
+        "graham_number": 11.33,
+        "blended_fair_value": 13.36,
+        "estimated_upside_pct": -84.7,
+        "valuation_models_used": 2
+      },
+      "fundamental_score": {
+        "total": 35,
+        "rating": "🟠 WEAK",
+        "pillars": {
+          "valuation": 0,
+          "profitability": 4,
+          "stability": 6,
+          "growth": 25,
+          "valuation_upside": 0
+        },
+        "key_notes": [
+          "Positive YoY revenue growth (42.7%)",
+          "Positive YoY earnings growth (50.0%)",
+          "Appears overvalued vs blended intrinsic estimate (~-85%)"
+        ]
+      },
+      "source": "scheduled_chunk",
+      "updated_at": "2026-12-08T12:11:23.930973+00:00"
+    },
+    "WELENT": {
+      "symbol": "WELENT",
+      "company_name": "Welspun Enterprises Limited",
+      "sector": "Industrials",
+      "industry": "Engineering & Construction",
+      "price": 687.0,
+      "ratios": {
+        "pe": 17.5076,
+        "pb": 2.782,
+        "roe_pct": 18.18,
+        "debt_to_equity": 58.679,
+        "profit_margin_pct": 13.34
+      },
+      "growth": {
+        "revenue_cagr_pct": null,
+        "net_income_cagr_pct": null,
+        "margin_trend": "unknown",
+        "revenue_growth_consistency_pct": null,
+        "years_of_data": 0
+      },
+      "valuation": {
+        "dcf_fair_value": 60.12,
+        "graham_number": 466.94,
+        "blended_fair_value": 466.94,
+        "estimated_upside_pct": -32.0,
+        "valuation_models_used": 1
+      },
+      "fundamental_score": {
+        "total": 70,
+        "rating": "🟢 BUY",
+        "pillars": {
+          "valuation": 14,
+          "profitability": 15,
+          "stability": 16,
+          "growth": 25,
+          "valuation_upside": 0
+        },
+        "key_notes": [
+          "Attractive PEG ratio",
+          "Strong ROE (18.2%)",
+          "Healthy net margin (13.3%)",
+          "Manageable debt level",
+          "Strong liquidity position",
+          "Positive YoY revenue growth (32.0%)"
+        ]
+      },
+      "source": "scheduled_chunk",
+      "updated_at": "2026-12-08T12:11:23.931192+00:00"
+    },
+    "WELSPLSOL": {
+      "symbol": "WELSPLSOL",
+      "company_name": "Welspun Specialty Solutions Limited",
+      "sector": "Basic Materials",
+      "industry": "Steel",
+      "price": 45.1,
+      "ratios": {
+        "pe": 214.7619,
+        "pb": 6.3521,
+        "roe_pct": 3.2,
+        "debt_to_equity": null,
+        "profit_margin_pct": 1.64
+      },
+      "growth": {
+        "revenue_cagr_pct": null,
+        "net_income_cagr_pct": null,
+        "margin_trend": "unknown",
+        "revenue_growth_consistency_pct": null,
+        "years_of_data": 0
+      },
+      "valuation": {
+        "dcf_fair_value": 20.04,
+        "graham_number": 5.79,
+        "blended_fair_value": 12.91,
+        "estimated_upside_pct": -71.4,
+        "valuation_models_used": 2
+      },
+      "fundamental_score": {
+        "total": 5,
+        "rating": "🔴 AVOID",
+        "pillars": {
+          "valuation": 0,
+          "profitability": 0,
+          "stability": 5,
+          "growth": 0,
+          "valuation_upside": 0
+        },
+        "key_notes": [
+          "Strong liquidity position",
+          "Appears overvalued vs blended intrinsic estimate (~-71%)"
+        ]
+      },
+      "source": "scheduled_chunk",
+      "updated_at": "2026-12-08T12:11:23.931301+00:00"
+    },
+    "WELSPUNLIV": {
+      "symbol": "WELSPUNLIV",
+      "company_name": "Welspun Living Limited",
+      "sector": "Consumer Cyclical",
+      "industry": "Textile Manufacturing",
+      "price": 287.35,
+      "ratios": {
+        "pe": 62.8775,
+        "pb": 5.3286,
+        "roe_pct": 8.85,
+        "debt_to_equity": 47.296,
+        "profit_margin_pct": 4.2
+      },
+      "growth": {
+        "revenue_cagr_pct": null,
+        "net_income_cagr_pct": null,
+        "margin_trend": "unknown",
+        "revenue_growth_consistency_pct": null,
+        "years_of_data": 0
+      },
+      "valuation": {
+        "dcf_fair_value": 141.31,
+        "graham_number": 74.46,
+        "blended_fair_value": 107.88,
+        "estimated_upside_pct": -62.5,
+        "valuation_models_used": 2
+      },
+      "fundamental_score": {
+        "total": 38,
+        "rating": "🟠 WEAK",
+        "pillars": {
+          "valuation": 0,
+          "profitability": 0,
+          "stability": 13,
+          "growth": 25,
+          "valuation_upside": 0
+        },
+        "key_notes": [
+          "Manageable debt level",
+          "Strong liquidity position",
+          "Positive YoY revenue growth (16.3%)",
+          "Positive YoY earnings growth (1284.6%)",
+          "Appears overvalued vs blended intrinsic estimate (~-62%)"
+        ]
+      },
+      "source": "scheduled_chunk",
+      "updated_at": "2026-12-08T12:11:23.931423+00:00"
+    },
+    "WENDT": {
+      "symbol": "WENDT",
+      "company_name": "Wendt (India) Limited",
+      "sector": "Industrials",
+      "industry": "Tools & Accessories",
+      "price": 6781.0,
+      "ratios": {
+        "pe": 68.7031,
+        "pb": 5.1334,
+        "roe_pct": 7.7,
+        "debt_to_equity": null,
+        "profit_margin_pct": 7.27
+      },
+      "growth": {
+        "revenue_cagr_pct": null,
+        "net_income_cagr_pct": null,
+        "margin_trend": "unknown",
+        "revenue_growth_consistency_pct": null,
+        "years_of_data": 0
+      },
+      "valuation": {
+        "dcf_fair_value": 1218.64,
+        "graham_number": 1712.75,
+        "blended_fair_value": 1465.7,
+        "estimated_upside_pct": -78.4,
+        "valuation_models_used": 2
+      },
+      "fundamental_score": {
+        "total": 33,
+        "rating": "🟠 WEAK",
+        "pillars": {
+          "valuation": 0,
+          "profitability": 0,
+          "stability": 8,
+          "growth": 25,
+          "valuation_upside": 0
+        },
+        "key_notes": [
+          "Strong liquidity position",
+          "Positive YoY revenue growth (28.2%)",
+          "Positive YoY earnings growth (103.8%)",
+          "Appears overvalued vs blended intrinsic estimate (~-78%)"
+        ]
+      },
+      "source": "scheduled_chunk",
+      "updated_at": "2026-12-08T12:11:23.931558+00:00"
+    },
+    "WEWORK": {
+      "symbol": "WEWORK",
+      "company_name": "WeWork India Management Limited",
+      "sector": "Real Estate",
+      "industry": "Real Estate Services",
+      "price": 712.65,
+      "ratios": {
+        "pe": 100.0913,
+        "pb": 29.0818,
+        "roe_pct": 36.44,
+        "debt_to_equity": 1643.926,
+        "profit_margin_pct": 3.53
+      },
+      "growth": {
+        "revenue_cagr_pct": null,
+        "net_income_cagr_pct": null,
+        "margin_trend": "unknown",
+        "revenue_growth_consistency_pct": null,
+        "years_of_data": 0
+      },
+      "valuation": {
+        "dcf_fair_value": 1183.02,
+        "graham_number": 62.66,
+        "blended_fair_value": 622.84,
+        "estimated_upside_pct": -12.6,
+        "valuation_models_used": 2
+      },
+      "fundamental_score": {
+        "total": 38,
+        "rating": "🟠 WEAK",
+        "pillars": {
+          "valuation": 0,
+          "profitability": 13,
+          "stability": 0,
+          "growth": 25,
+          "valuation_upside": 0
+        },
+        "key_notes": [
+          "Excellent ROE (36.4%)",
+          "High leverage",
+          "Positive YoY revenue growth (33.6%)",
+          "Positive YoY earnings growth (208.5%)",
+          "Appears overvalued vs blended intrinsic estimate (~-13%)"
+        ]
+      },
+      "source": "scheduled_chunk",
+      "updated_at": "2026-12-08T12:11:23.931782+00:00"
+    },
+    "WHEELS": {
+      "symbol": "WHEELS",
+      "company_name": "Wheels India Limited",
+      "sector": "Consumer Cyclical",
+      "industry": "Auto Parts",
+      "price": 2317.0,
+      "ratios": {
+        "pe": 29.5649,
+        "pb": 3.7651,
+        "roe_pct": 15.59,
+        "debt_to_equity": 50.371,
+        "profit_margin_pct": 3.12
+      },
+      "growth": {
+        "revenue_cagr_pct": null,
+        "net_income_cagr_pct": null,
+        "margin_trend": "unknown",
+        "revenue_growth_consistency_pct": null,
+        "years_of_data": 0
+      },
+      "valuation": {
+        "dcf_fair_value": 1148.25,
+        "graham_number": 1041.69,
+        "blended_fair_value": 1094.97,
+        "estimated_upside_pct": -52.7,
+        "valuation_models_used": 2
+      },
+      "fundamental_score": {
+        "total": 57,
+        "rating": "🟡 HOLD",
+        "pillars": {
+          "valuation": 14,
+          "profitability": 7,
+          "stability": 11,
+          "growth": 25,
+          "valuation_upside": 0
+        },
+        "key_notes": [
+          "Attractive PEG ratio",
+          "Strong ROE (15.6%)",
+          "Manageable debt level",
+          "Positive YoY revenue growth (35.4%)",
+          "Positive YoY earnings growth (90.9%)",
+          "Appears overvalued vs blended intrinsic estimate (~-53%)"
+        ]
+      },
+      "source": "scheduled_chunk",
+      "updated_at": "2026-12-08T12:11:23.931894+00:00"
+    },
+    "WILLAMAGOR": {
+      "symbol": "WILLAMAGOR",
+      "company_name": "Williamson Magor & Co. Limited",
+      "sector": "Financial Services",
+      "industry": "Credit Services",
+      "price": 20.8,
+      "ratios": {
+        "pe": 2.3583,
+        "pb": -0.1029,
+        "roe_pct": 0.0,
+        "debt_to_equity": null,
+        "profit_margin_pct": 0.0
+      },
+      "growth": {
+        "revenue_cagr_pct": null,
+        "net_income_cagr_pct": null,
+        "margin_trend": "unknown",
+        "revenue_growth_consistency_pct": null,
+        "years_of_data": 0
+      },
+      "valuation": {
+        "dcf_fair_value": -492.12,
+        "graham_number": null,
+        "blended_fair_value": null,
+        "estimated_upside_pct": null,
+        "valuation_models_used": 0
+      },
+      "fundamental_score": {
+        "total": 8,
+        "rating": "🔴 AVOID",
+        "pillars": {
+          "valuation": 8,
+          "profitability": 0,
+          "stability": 0,
+          "growth": 0,
+          "valuation_upside": 0
+        },
+        "key_notes": [
+          "Insufficient data for intrinsic value estimate"
+        ]
+      },
+      "source": "scheduled_chunk",
+      "updated_at": "2026-12-08T12:11:23.932104+00:00"
+    },
+    "WINDLAS": {
+      "symbol": "WINDLAS",
+      "company_name": "Windlas Biotech Limited",
+      "sector": "Healthcare",
+      "industry": "Drug Manufacturers - Specialty & Generic",
+      "price": 974.6,
+      "ratios": {
+        "pe": 31.058,
+        "pb": 3.534,
+        "roe_pct": 12.09,
+        "debt_to_equity": 9.388,
+        "profit_margin_pct": 6.78
+      },
+      "growth": {
+        "revenue_cagr_pct": null,
+        "net_income_cagr_pct": null,
+        "margin_trend": "unknown",
+        "revenue_growth_consistency_pct": null,
+        "years_of_data": 0
+      },
+      "valuation": {
+        "dcf_fair_value": 445.54,
+        "graham_number": 441.26,
+        "blended_fair_value": 443.4,
+        "estimated_upside_pct": -54.5,
+        "valuation_models_used": 2
+      },
+      "fundamental_score": {
+        "total": 40,
+        "rating": "🟠 WEAK",
+        "pillars": {
+          "valuation": 4,
+          "profitability": 4,
+          "stability": 20,
+          "growth": 12,
+          "valuation_upside": 0
+        },
+        "key_notes": [
+          "Very low debt",
+          "Strong liquidity position",
+          "Positive YoY revenue growth (18.7%)",
+          "Appears overvalued vs blended intrinsic estimate (~-54%)"
+        ]
+      },
+      "source": "scheduled_chunk",
+      "updated_at": "2026-12-08T12:11:23.932210+00:00"
+    },
+    "WINDMACHIN": {
+      "symbol": "WINDMACHIN",
+      "company_name": "Windsor Machines Limited",
+      "sector": "Industrials",
+      "industry": "Specialty Industrial Machinery",
+      "price": 284.9,
+      "ratios": {
+        "pe": null,
+        "pb": 4.1889,
+        "roe_pct": 0.1,
+        "debt_to_equity": 12.828,
+        "profit_margin_pct": 0.11
+      },
+      "growth": {
+        "revenue_cagr_pct": null,
+        "net_income_cagr_pct": null,
+        "margin_trend": "unknown",
+        "revenue_growth_consistency_pct": null,
+        "years_of_data": 0
+      },
+      "valuation": {
+        "dcf_fair_value": null,
+        "graham_number": null,
+        "blended_fair_value": null,
+        "estimated_upside_pct": null,
+        "valuation_models_used": 0
+      },
+      "fundamental_score": {
+        "total": 29,
+        "rating": "🔴 AVOID",
+        "pillars": {
+          "valuation": 0,
+          "profitability": 0,
+          "stability": 17,
+          "growth": 12,
+          "valuation_upside": 0
+        },
+        "key_notes": [
+          "Very low debt",
+          "Strong liquidity position",
+          "Positive YoY revenue growth (33.8%)",
+          "Insufficient data for intrinsic value estimate"
+        ]
+      },
+      "source": "scheduled_chunk",
+      "updated_at": "2026-12-08T12:11:23.932332+00:00"
+    },
+    "WIPL": {
+      "symbol": "WIPL",
+      "company_name": "The Western India Plywoods Limited",
+      "sector": "Basic Materials",
+      "industry": "Lumber & Wood Production",
+      "price": 162.0,
+      "ratios": {
+        "pe": 218.9189,
+        "pb": 3.0806,
+        "roe_pct": 0.71,
+        "debt_to_equity": 19.553,
+        "profit_margin_pct": 0.5
+      },
+      "growth": {
+        "revenue_cagr_pct": null,
+        "net_income_cagr_pct": null,
+        "margin_trend": "unknown",
+        "revenue_growth_consistency_pct": null,
+        "years_of_data": 0
+      },
+      "valuation": {
+        "dcf_fair_value": 102.61,
+        "graham_number": 29.59,
+        "blended_fair_value": 66.1,
+        "estimated_upside_pct": -59.2,
+        "valuation_models_used": 2
+      },
+      "fundamental_score": {
+        "total": 34,
+        "rating": "🟠 WEAK",
+        "pillars": {
+          "valuation": 4,
+          "profitability": 0,
+          "stability": 17,
+          "growth": 13,
+          "valuation_upside": 0
+        },
+        "key_notes": [
+          "Very low debt",
+          "Strong liquidity position",
+          "Positive YoY earnings growth (228.0%)",
+          "Appears overvalued vs blended intrinsic estimate (~-59%)"
+        ]
+      },
+      "source": "scheduled_chunk",
+      "updated_at": "2026-12-08T12:11:23.932445+00:00"
+    },
+    "WOCKPHARMA": {
+      "symbol": "WOCKPHARMA",
+      "company_name": "Wockhardt Limited",
+      "sector": "Healthcare",
+      "industry": "Drug Manufacturers - Specialty & Generic",
+      "price": 2398.2,
+      "ratios": {
+        "pe": 95.0912,
+        "pb": 7.5734,
+        "roe_pct": 7.81,
+        "debt_to_equity": 40.691,
+        "profit_margin_pct": 10.68
+      },
+      "growth": {
+        "revenue_cagr_pct": null,
+        "net_income_cagr_pct": null,
+        "margin_trend": "unknown",
+        "revenue_growth_consistency_pct": null,
+        "years_of_data": 0
+      },
+      "valuation": {
+        "dcf_fair_value": -63.34,
+        "graham_number": 423.9,
+        "blended_fair_value": 423.9,
+        "estimated_upside_pct": -82.3,
+        "valuation_models_used": 1
+      },
+      "fundamental_score": {
+        "total": 31,
+        "rating": "🟠 WEAK",
+        "pillars": {
+          "valuation": 0,
+          "profitability": 6,
+          "stability": 13,
+          "growth": 12,
+          "valuation_upside": 0
+        },
+        "key_notes": [
+          "Healthy net margin (10.7%)",
+          "Manageable debt level",
+          "Strong liquidity position",
+          "Positive YoY revenue growth (23.9%)",
+          "Appears overvalued vs blended intrinsic estimate (~-82%)"
+        ]
+      },
+      "source": "scheduled_chunk",
+      "updated_at": "2026-12-08T12:11:23.932695+00:00"
+    },
+    "WONDERLA": {
+      "symbol": "WONDERLA",
+      "company_name": "Wonderla Holidays Limited",
+      "sector": "Consumer Cyclical",
+      "industry": "Leisure",
+      "price": 488.1,
+      "ratios": {
+        "pe": 29.9816,
+        "pb": 1.6662,
+        "roe_pct": 5.73,
+        "debt_to_equity": 0.321,
+        "profit_margin_pct": 16.48
+      },
+      "growth": {
+        "revenue_cagr_pct": null,
+        "net_income_cagr_pct": null,
+        "margin_trend": "unknown",
+        "revenue_growth_consistency_pct": null,
+        "years_of_data": 0
+      },
+      "valuation": {
+        "dcf_fair_value": null,
+        "graham_number": 327.57,
+        "blended_fair_value": 327.57,
+        "estimated_upside_pct": -32.9,
+        "valuation_models_used": 1
+      },
+      "fundamental_score": {
+        "total": 51,
+        "rating": "🟡 HOLD",
+        "pillars": {
+          "valuation": 14,
+          "profitability": 9,
+          "stability": 16,
+          "growth": 12,
+          "valuation_upside": 0
+        },
+        "key_notes": [
+          "Attractive PEG ratio",
+          "High net margin (16.5%)",
+          "Manageable debt level",
+          "Strong liquidity position",
+          "Positive YoY revenue growth (45.4%)",
+          "Appears overvalued vs blended intrinsic estimate (~-33%)"
+        ]
+      },
+      "source": "scheduled_chunk",
+      "updated_at": "2026-12-08T12:11:23.932800+00:00"
+    },
+    "WORTHPERI": {
+      "symbol": "WORTHPERI",
+      "company_name": "Worth Peripherals Limited",
+      "sector": "Consumer Cyclical",
+      "industry": "Packaging & Containers",
+      "price": 145.53,
+      "ratios": {
+        "pe": 19.1992,
+        "pb": 1.203,
+        "roe_pct": 7.79,
+        "debt_to_equity": 25.472,
+        "profit_margin_pct": 3.71
+      },
+      "growth": {
+        "revenue_cagr_pct": null,
+        "net_income_cagr_pct": null,
+        "margin_trend": "unknown",
+        "revenue_growth_consistency_pct": null,
+        "years_of_data": 0
+      },
+      "valuation": {
+        "dcf_fair_value": null,
+        "graham_number": 143.64,
+        "blended_fair_value": 143.64,
+        "estimated_upside_pct": -1.3,
+        "valuation_models_used": 1
+      },
+      "fundamental_score": {
+        "total": 50,
+        "rating": "🟡 HOLD",
+        "pillars": {
+          "valuation": 12,
+          "profitability": 0,
+          "stability": 20,
+          "growth": 12,
+          "valuation_upside": 6
+        },
+        "key_notes": [
+          "Trading near/below book value",
+          "Very low debt",
+          "Strong liquidity position",
+          "Positive YoY revenue growth (14.5%)"
+        ]
+      },
+      "source": "scheduled_chunk",
+      "updated_at": "2026-12-08T12:11:23.932903+00:00"
+    },
+    "WPIL": {
+      "symbol": "WPIL",
+      "company_name": "WPIL Limited",
+      "sector": "Industrials",
+      "industry": "Specialty Industrial Machinery",
+      "price": 366.25,
+      "ratios": {
+        "pe": 23.7055,
+        "pb": 2.1828,
+        "roe_pct": 11.17,
+        "debt_to_equity": 23.046,
+        "profit_margin_pct": 7.92
+      },
+      "growth": {
+        "revenue_cagr_pct": null,
+        "net_income_cagr_pct": null,
+        "margin_trend": "unknown",
+        "revenue_growth_consistency_pct": null,
+        "years_of_data": 0
+      },
+      "valuation": {
+        "dcf_fair_value": null,
+        "graham_number": 241.51,
+        "blended_fair_value": 241.51,
+        "estimated_upside_pct": -34.1,
+        "valuation_models_used": 1
+      },
+      "fundamental_score": {
+        "total": 35,
+        "rating": "🟠 WEAK",
+        "pillars": {
+          "valuation": 9,
+          "profitability": 6,
+          "stability": 20,
+          "growth": 0,
+          "valuation_upside": 0
+        },
+        "key_notes": [
+          "Very low debt",
+          "Strong liquidity position",
+          "Appears overvalued vs blended intrinsic estimate (~-34%)"
+        ]
+      },
+      "source": "scheduled_chunk",
+      "updated_at": "2026-12-08T12:11:23.933005+00:00"
+    },
+    "WSI": {
+      "symbol": "WSI",
+      "company_name": "W.S. Industries (India) Limited",
+      "sector": "Industrials",
+      "industry": "Engineering & Construction",
+      "price": 67.41,
+      "ratios": {
+        "pe": 2247.0002,
+        "pb": 1.1939,
+        "roe_pct": 0.11,
+        "debt_to_equity": 16.667,
+        "profit_margin_pct": 1.86
+      },
+      "growth": {
+        "revenue_cagr_pct": null,
+        "net_income_cagr_pct": null,
+        "margin_trend": "unknown",
+        "revenue_growth_consistency_pct": null,
+        "years_of_data": 0
+      },
+      "valuation": {
+        "dcf_fair_value": null,
+        "graham_number": 6.17,
+        "blended_fair_value": 6.17,
+        "estimated_upside_pct": -90.8,
+        "valuation_models_used": 1
+      },
+      "fundamental_score": {
+        "total": 27,
+        "rating": "🔴 AVOID",
+        "pillars": {
+          "valuation": 7,
+          "profitability": 0,
+          "stability": 20,
+          "growth": 0,
+          "valuation_upside": 0
+        },
+        "key_notes": [
+          "Trading near/below book value",
+          "Very low debt",
+          "Strong liquidity position",
+          "Appears overvalued vs blended intrinsic estimate (~-91%)"
+        ]
+      },
+      "source": "scheduled_chunk",
+      "updated_at": "2026-12-08T12:11:23.933107+00:00"
+    },
+    "WSTCSTPAPR": {
+      "symbol": "WSTCSTPAPR",
+      "company_name": "West Coast Paper Mills Limited",
+      "sector": "Basic Materials",
+      "industry": "Paper & Paper Products",
+      "price": 650.1,
+      "ratios": {
+        "pe": 13.2945,
+        "pb": 1.1203,
+        "roe_pct": 7.91,
+        "debt_to_equity": 11.21,
+        "profit_margin_pct": 7.01
+      },
+      "growth": {
+        "revenue_cagr_pct": null,
+        "net_income_cagr_pct": null,
+        "margin_trend": "unknown",
+        "revenue_growth_consistency_pct": null,
+        "years_of_data": 0
+      },
+      "valuation": {
+        "dcf_fair_value": 213.09,
+        "graham_number": 799.04,
+        "blended_fair_value": 506.06,
+        "estimated_upside_pct": -22.2,
+        "valuation_models_used": 2
+      },
+      "fundamental_score": {
+        "total": 65,
+        "rating": "🟢 BUY",
+        "pillars": {
+          "valuation": 20,
+          "profitability": 0,
+          "stability": 20,
+          "growth": 25,
+          "valuation_upside": 0
+        },
+        "key_notes": [
+          "Trading near/below book value",
+          "Attractive PEG ratio",
+          "Very low debt",
+          "Strong liquidity position",
+          "Positive YoY revenue growth (22.4%)",
+          "Positive YoY earnings growth (532.8%)"
+        ]
+      },
+      "source": "scheduled_chunk",
+      "updated_at": "2026-12-08T12:11:23.933221+00:00"
+    },
+    "XCHANGING": {
+      "symbol": "XCHANGING",
+      "company_name": "Xchanging Solutions Limited",
+      "sector": "Technology",
+      "industry": "Information Technology Services",
+      "price": 55.98,
+      "ratios": {
+        "pe": 10.444,
+        "pb": 1.5082,
+        "roe_pct": 15.29,
+        "debt_to_equity": 11.557,
+        "profit_margin_pct": 28.86
+      },
+      "growth": {
+        "revenue_cagr_pct": null,
+        "net_income_cagr_pct": null,
+        "margin_trend": "unknown",
+        "revenue_growth_consistency_pct": null,
+        "years_of_data": 0
+      },
+      "valuation": {
+        "dcf_fair_value": 72.08,
+        "graham_number": 66.91,
+        "blended_fair_value": 69.5,
+        "estimated_upside_pct": 24.2,
+        "valuation_models_used": 2
+      },
+      "fundamental_score": {
+        "total": 60,
+        "rating": "🟢 BUY",
+        "pillars": {
+          "valuation": 12,
+          "profitability": 18,
+          "stability": 20,
+          "growth": 0,
+          "valuation_upside": 10
+        },
+        "key_notes": [
+          "Strong ROE (15.3%)",
+          "High net margin (28.9%)",
+          "Very low debt",
+          "Strong liquidity position",
+          "Modest estimated undervaluation (~24%)"
+        ]
+      },
+      "source": "scheduled_chunk",
+      "updated_at": "2026-12-08T12:11:23.933327+00:00"
+    },
+    "XELPMOC": {
+      "symbol": "XELPMOC",
+      "company_name": "Xelpmoc Design and Tech Limited",
+      "sector": "Technology",
+      "industry": "Information Technology Services",
+      "price": 80.45,
+      "ratios": {
+        "pe": null,
+        "pb": 1.7707,
+        "roe_pct": -11.36,
+        "debt_to_equity": 0.063,
+        "profit_margin_pct": -204.0
+      },
+      "growth": {
+        "revenue_cagr_pct": null,
+        "net_income_cagr_pct": null,
+        "margin_trend": "unknown",
+        "revenue_growth_consistency_pct": null,
+        "years_of_data": 0
+      },
+      "valuation": {
+        "dcf_fair_value": null,
+        "graham_number": null,
+        "blended_fair_value": null,
+        "estimated_upside_pct": null,
+        "valuation_models_used": 0
+      },
+      "fundamental_score": {
+        "total": 36,
+        "rating": "🟠 WEAK",
+        "pillars": {
+          "valuation": 4,
+          "profitability": 0,
+          "stability": 20,
+          "growth": 12,
+          "valuation_upside": 0
+        },
+        "key_notes": [
+          "Very low debt",
+          "Strong liquidity position",
+          "Positive YoY revenue growth (13.8%)",
+          "Insufficient data for intrinsic value estimate"
+        ]
+      },
+      "source": "scheduled_chunk",
+      "updated_at": "2026-12-08T12:11:23.933432+00:00"
+    },
+    "XPROINDIA": {
+      "symbol": "XPROINDIA",
+      "company_name": "Xpro India Limited",
+      "sector": "Basic Materials",
+      "industry": "Specialty Chemicals",
+      "price": 1165.4,
+      "ratios": {
+        "pe": 76.9241,
+        "pb": 3.5275,
+        "roe_pct": 4.66,
+        "debt_to_equity": 38.843,
+        "profit_margin_pct": 5.96
+      },
+      "growth": {
+        "revenue_cagr_pct": null,
+        "net_income_cagr_pct": null,
+        "margin_trend": "unknown",
+        "revenue_growth_consistency_pct": null,
+        "years_of_data": 0
+      },
+      "valuation": {
+        "dcf_fair_value": null,
+        "graham_number": 335.58,
+        "blended_fair_value": 335.58,
+        "estimated_upside_pct": -71.2,
+        "valuation_models_used": 1
+      },
+      "fundamental_score": {
+        "total": 45,
+        "rating": "🟡 HOLD",
+        "pillars": {
+          "valuation": 4,
+          "profitability": 0,
+          "stability": 16,
+          "growth": 25,
+          "valuation_upside": 0
+        },
+        "key_notes": [
+          "Manageable debt level",
+          "Strong liquidity position",
+          "Positive YoY revenue growth (47.4%)",
+          "Positive YoY earnings growth (50.5%)",
+          "Appears overvalued vs blended intrinsic estimate (~-71%)"
+        ]
+      },
+      "source": "scheduled_chunk",
+      "updated_at": "2026-12-08T12:11:23.933556+00:00"
+    },
+    "XTGLOBAL": {
+      "symbol": "XTGLOBAL",
+      "company_name": "XTGlobal Infotech Limited",
+      "sector": "Technology",
+      "industry": "Software - Application",
+      "price": 28.35,
+      "ratios": {
+        "pe": 33.3529,
+        "pb": 1.7847,
+        "roe_pct": 7.61,
+        "debt_to_equity": 24.046,
+        "profit_margin_pct": 4.31
+      },
+      "growth": {
+        "revenue_cagr_pct": null,
+        "net_income_cagr_pct": null,
+        "margin_trend": "unknown",
+        "revenue_growth_consistency_pct": null,
+        "years_of_data": 0
+      },
+      "valuation": {
+        "dcf_fair_value": null,
+        "graham_number": 17.43,
+        "blended_fair_value": 17.43,
+        "estimated_upside_pct": -38.5,
+        "valuation_models_used": 1
+      },
+      "fundamental_score": {
+        "total": 37,
+        "rating": "🟠 WEAK",
+        "pillars": {
+          "valuation": 4,
+          "profitability": 0,
+          "stability": 20,
+          "growth": 13,
+          "valuation_upside": 0
+        },
+        "key_notes": [
+          "Very low debt",
+          "Strong liquidity position",
+          "Positive YoY earnings growth (40.0%)",
+          "Appears overvalued vs blended intrinsic estimate (~-38%)"
+        ]
+      },
+      "source": "scheduled_chunk",
+      "updated_at": "2026-12-08T12:11:23.933671+00:00"
+    },
+    "YASHO": {
+      "symbol": "YASHO",
+      "company_name": "Yasho Industries Limited",
+      "sector": "Basic Materials",
+      "industry": "Specialty Chemicals",
+      "price": 3704.8,
+      "ratios": {
+        "pe": 51.642,
+        "pb": 8.7304,
+        "roe_pct": 18.42,
+        "debt_to_equity": 122.324,
+        "profit_margin_pct": 7.84
+      },
+      "growth": {
+        "revenue_cagr_pct": null,
+        "net_income_cagr_pct": null,
+        "margin_trend": "unknown",
+        "revenue_growth_consistency_pct": null,
+        "years_of_data": 0
+      },
+      "valuation": {
+        "dcf_fair_value": 722.45,
+        "graham_number": 827.63,
+        "blended_fair_value": 775.04,
+        "estimated_upside_pct": -79.1,
+        "valuation_models_used": 2
+      },
+      "fundamental_score": {
+        "total": 40,
+        "rating": "🟠 WEAK",
+        "pillars": {
+          "valuation": 0,
+          "profitability": 9,
+          "stability": 6,
+          "growth": 25,
+          "valuation_upside": 0
+        },
+        "key_notes": [
+          "Strong ROE (18.4%)",
+          "Positive YoY revenue growth (89.7%)",
+          "Positive YoY earnings growth (593.1%)",
+          "Appears overvalued vs blended intrinsic estimate (~-79%)"
+        ]
+      },
+      "source": "scheduled_chunk",
+      "updated_at": "2026-12-08T12:11:23.933777+00:00"
+    },
+    "YATHARTH": {
+      "symbol": "YATHARTH",
+      "company_name": "Yatharth Hospital & Trauma Care Services Limited",
+      "sector": "Healthcare",
+      "industry": "Medical Care Facilities",
+      "price": 1096.0,
+      "ratios": {
+        "pe": 55.5781,
+        "pb": 5.6302,
+        "roe_pct": 10.0,
+        "debt_to_equity": 24.654,
+        "profit_margin_pct": 12.74
+      },
+      "growth": {
+        "revenue_cagr_pct": null,
+        "net_income_cagr_pct": null,
+        "margin_trend": "unknown",
+        "revenue_growth_consistency_pct": null,
+        "years_of_data": 0
+      },
+      "valuation": {
+        "dcf_fair_value": null,
+        "graham_number": 293.89,
+        "blended_fair_value": 293.89,
+        "estimated_upside_pct": -73.2,
+        "valuation_models_used": 1
+      },
+      "fundamental_score": {
+        "total": 56,
+        "rating": "🟡 HOLD",
+        "pillars": {
+          "valuation": 5,
+          "profitability": 6,
+          "stability": 20,
+          "growth": 25,
+          "valuation_upside": 0
+        },
+        "key_notes": [
+          "Attractive PEG ratio",
+          "Healthy net margin (12.7%)",
+          "Very low debt",
+          "Strong liquidity position",
+          "Positive YoY revenue growth (54.4%)",
+          "Positive YoY earnings growth (22.7%)"
+        ]
+      },
+      "source": "scheduled_chunk",
+      "updated_at": "2026-12-08T12:11:23.933880+00:00"
+    },
+    "YATRA": {
+      "symbol": "YATRA",
+      "company_name": "Yatra Online Limited",
+      "sector": "Consumer Cyclical",
+      "industry": "Travel Services",
+      "price": 90.72,
+      "ratios": {
+        "pe": 88.9412,
+        "pb": 1.635,
+        "roe_pct": 1.96,
+        "debt_to_equity": 18.278,
+        "profit_margin_pct": 1.9
+      },
+      "growth": {
+        "revenue_cagr_pct": null,
+        "net_income_cagr_pct": null,
+        "margin_trend": "unknown",
+        "revenue_growth_consistency_pct": null,
+        "years_of_data": 0
+      },
+      "valuation": {
+        "dcf_fair_value": 41.53,
+        "graham_number": 35.68,
+        "blended_fair_value": 38.61,
+        "estimated_upside_pct": -57.4,
+        "valuation_models_used": 2
+      },
+      "fundamental_score": {
+        "total": 29,
+        "rating": "🔴 AVOID",
+        "pillars": {
+          "valuation": 9,
+          "profitability": 0,
+          "stability": 20,
+          "growth": 0,
+          "valuation_upside": 0
+        },
+        "key_notes": [
+          "Attractive PEG ratio",
+          "Very low debt",
+          "Strong liquidity position",
+          "Appears overvalued vs blended intrinsic estimate (~-57%)"
+        ]
+      },
+      "source": "scheduled_chunk",
+      "updated_at": "2026-12-08T12:11:23.933990+00:00"
+    },
+    "YESBANK": {
+      "symbol": "YESBANK",
+      "company_name": "Yes Bank Limited",
+      "sector": "Financial Services",
+      "industry": "Banks - Regional",
+      "price": 17.73,
+      "ratios": {
+        "pe": 13.4318,
+        "pb": 1.0289,
+        "roe_pct": 8.17,
+        "debt_to_equity": null,
+        "profit_margin_pct": 24.48
+      },
+      "growth": {
+        "revenue_cagr_pct": null,
+        "net_income_cagr_pct": null,
+        "margin_trend": "unknown",
+        "revenue_growth_consistency_pct": null,
+        "years_of_data": 0
+      },
+      "valuation": {
+        "dcf_fair_value": 113.23,
+        "graham_number": 22.62,
+        "blended_fair_value": 67.92,
+        "estimated_upside_pct": 283.1,
+        "valuation_models_used": 2
+      },
+      "fundamental_score": {
+        "total": 71,
+        "rating": "🟢 BUY",
+        "pillars": {
+          "valuation": 20,
+          "profitability": 11,
+          "stability": 0,
+          "growth": 25,
+          "valuation_upside": 15
+        },
+        "key_notes": [
+          "Trading near/below book value",
+          "Attractive PEG ratio",
+          "High net margin (24.5%)",
+          "Positive YoY revenue growth (23.7%)",
+          "Positive YoY earnings growth (61.9%)",
+          "Significant estimated undervaluation (~283%)"
+        ]
+      },
+      "source": "scheduled_chunk",
+      "updated_at": "2026-12-08T12:11:23.934092+00:00"
+    },
+    "YUKEN": {
+      "symbol": "YUKEN",
+      "company_name": "Yuken India Limited",
+      "sector": "Industrials",
+      "industry": "Specialty Industrial Machinery",
+      "price": 1037.0,
+      "ratios": {
+        "pe": 80.5124,
+        "pb": 3.6752,
+        "roe_pct": 4.63,
+        "debt_to_equity": 42.304,
+        "profit_margin_pct": 3.24
+      },
+      "growth": {
+        "revenue_cagr_pct": null,
+        "net_income_cagr_pct": null,
+        "margin_trend": "unknown",
+        "revenue_growth_consistency_pct": null,
+        "years_of_data": 0
+      },
+      "valuation": {
+        "dcf_fair_value": null,
+        "graham_number": 285.96,
+        "blended_fair_value": 285.96,
+        "estimated_upside_pct": -72.4,
+        "valuation_models_used": 1
+      },
+      "fundamental_score": {
+        "total": 40,
+        "rating": "🟠 WEAK",
+        "pillars": {
+          "valuation": 4,
+          "profitability": 0,
+          "stability": 11,
+          "growth": 25,
+          "valuation_upside": 0
+        },
+        "key_notes": [
+          "Manageable debt level",
+          "Positive YoY revenue growth (42.5%)",
+          "Positive YoY earnings growth (34.6%)",
+          "Appears overvalued vs blended intrinsic estimate (~-72%)"
+        ]
+      },
+      "source": "scheduled_chunk",
+      "updated_at": "2026-12-08T12:11:23.934193+00:00"
+    },
+    "ZAGGLE": {
+      "symbol": "ZAGGLE",
+      "company_name": "Zaggle Prepaid Ocean Services Limited",
+      "sector": "Technology",
+      "industry": "Software - Infrastructure",
+      "price": 170.03,
+      "ratios": {
+        "pe": 19.126,
+        "pb": 1.5784,
+        "roe_pct": 8.6,
+        "debt_to_equity": 2.25,
+        "profit_margin_pct": 5.54
+      },
+      "growth": {
+        "revenue_cagr_pct": null,
+        "net_income_cagr_pct": null,
+        "margin_trend": "unknown",
+        "revenue_growth_consistency_pct": null,
+        "years_of_data": 0
+      },
+      "valuation": {
+        "dcf_fair_value": null,
+        "graham_number": 146.79,
+        "blended_fair_value": 146.79,
+        "estimated_upside_pct": -13.7,
+        "valuation_models_used": 1
+      },
+      "fundamental_score": {
+        "total": 38,
+        "rating": "🟠 WEAK",
+        "pillars": {
+          "valuation": 14,
+          "profitability": 4,
+          "stability": 8,
+          "growth": 12,
+          "valuation_upside": 0
+        },
+        "key_notes": [
+          "Attractive PEG ratio",
+          "High leverage",
+          "Strong liquidity position",
+          "Positive YoY revenue growth (34.2%)",
+          "Appears overvalued vs blended intrinsic estimate (~-14%)"
+        ]
+      },
+      "source": "scheduled_chunk",
+      "updated_at": "2026-12-08T12:11:23.934302+00:00"
+    },
+    "ZEEMEDIA": {
+      "symbol": "ZEEMEDIA",
+      "company_name": "Zee Media Corporation Limited",
+      "sector": "Communication Services",
+      "industry": "Broadcasting",
+      "price": 7.4,
+      "ratios": {
+        "pe": null,
+        "pb": 2.0169,
+        "roe_pct": -5.26,
+        "debt_to_equity": 55.119,
+        "profit_margin_pct": -1.49
+      },
+      "growth": {
+        "revenue_cagr_pct": null,
+        "net_income_cagr_pct": null,
+        "margin_trend": "unknown",
+        "revenue_growth_consistency_pct": null,
+        "years_of_data": 0
+      },
+      "valuation": {
+        "dcf_fair_value": 23.69,
+        "graham_number": null,
+        "blended_fair_value": 23.69,
+        "estimated_upside_pct": 220.1,
+        "valuation_models_used": 1
+      },
+      "fundamental_score": {
+        "total": 27,
+        "rating": "🔴 AVOID",
+        "pillars": {
+          "valuation": 4,
+          "profitability": 0,
+          "stability": 8,
+          "growth": 0,
+          "valuation_upside": 15
+        },
+        "key_notes": [
+          "Manageable debt level",
+          "Significant estimated undervaluation (~220%)"
+        ]
+      },
+      "source": "scheduled_chunk",
+      "updated_at": "2026-12-08T12:11:23.934511+00:00"
+    },
+    "ZENITHEXPO": {
+      "symbol": "ZENITHEXPO",
+      "company_name": "Zenith Exports Limited",
+      "sector": "Consumer Cyclical",
+      "industry": "Textile Manufacturing",
+      "price": 160.18,
+      "ratios": {
+        "pe": null,
+        "pb": 1.0208,
+        "roe_pct": -0.07,
+        "debt_to_equity": 3.586,
+        "profit_margin_pct": -0.12
+      },
+      "growth": {
+        "revenue_cagr_pct": null,
+        "net_income_cagr_pct": null,
+        "margin_trend": "unknown",
+        "revenue_growth_consistency_pct": null,
+        "years_of_data": 0
+      },
+      "valuation": {
+        "dcf_fair_value": 183.02,
+        "graham_number": null,
+        "blended_fair_value": 183.02,
+        "estimated_upside_pct": 14.3,
+        "valuation_models_used": 1
+      },
+      "fundamental_score": {
+        "total": 25,
+        "rating": "🔴 AVOID",
+        "pillars": {
+          "valuation": 7,
+          "profitability": 0,
+          "stability": 8,
+          "growth": 0,
+          "valuation_upside": 10
+        },
+        "key_notes": [
+          "Trading near/below book value",
+          "High leverage",
+          "Strong liquidity position",
+          "Modest estimated undervaluation (~14%)"
+        ]
+      },
+      "source": "scheduled_chunk",
+      "updated_at": "2026-12-08T12:11:23.934634+00:00"
+    },
+    "ZENITHSTL": {
+      "symbol": "ZENITHSTL",
+      "company_name": "Zenith Steel Pipes & Industries Limited",
+      "sector": "Basic Materials",
+      "industry": "Steel",
+      "price": 4.74,
+      "ratios": {
+        "pe": 18.2308,
+        "pb": -0.2936,
+        "roe_pct": 0.0,
+        "debt_to_equity": null,
+        "profit_margin_pct": 8.63
+      },
+      "growth": {
+        "revenue_cagr_pct": null,
+        "net_income_cagr_pct": null,
+        "margin_trend": "unknown",
+        "revenue_growth_consistency_pct": null,
+        "years_of_data": 0
+      },
+      "valuation": {
+        "dcf_fair_value": null,
+        "graham_number": null,
+        "blended_fair_value": null,
+        "estimated_upside_pct": null,
+        "valuation_models_used": 0
+      },
+      "fundamental_score": {
+        "total": 9,
+        "rating": "🔴 AVOID",
+        "pillars": {
+          "valuation": 5,
+          "profitability": 4,
+          "stability": 0,
+          "growth": 0,
+          "valuation_upside": 0
+        },
+        "key_notes": [
+          "Healthy net margin (8.6%)",
+          "Insufficient data for intrinsic value estimate"
+        ]
+      },
+      "source": "scheduled_chunk",
+      "updated_at": "2026-12-08T12:11:23.934746+00:00"
+    },
+    "ZENTEC": {
+      "symbol": "ZENTEC",
+      "company_name": "Zen Technologies Limited",
+      "sector": "Industrials",
+      "industry": "Aerospace & Defense",
+      "price": 1896.2,
+      "ratios": {
+        "pe": 81.0342,
+        "pb": 8.5678,
+        "roe_pct": 12.15,
+        "debt_to_equity": 1.392,
+        "profit_margin_pct": 24.96
+      },
+      "growth": {
+        "revenue_cagr_pct": null,
+        "net_income_cagr_pct": null,
+        "margin_trend": "unknown",
+        "revenue_growth_consistency_pct": null,
+        "years_of_data": 0
+      },
+      "valuation": {
+        "dcf_fair_value": 482.89,
+        "graham_number": 341.35,
+        "blended_fair_value": 412.12,
+        "estimated_upside_pct": -78.3,
+        "valuation_models_used": 2
+      },
+      "fundamental_score": {
+        "total": 56,
+        "rating": "🟡 HOLD",
+        "pillars": {
+          "valuation": 5,
+          "profitability": 15,
+          "stability": 11,
+          "growth": 25,
+          "valuation_upside": 0
+        },
+        "key_notes": [
+          "Attractive PEG ratio",
+          "High net margin (25.0%)",
+          "Strong liquidity position",
+          "Positive YoY revenue growth (98.8%)",
+          "Positive YoY earnings growth (50.9%)",
+          "Appears overvalued vs blended intrinsic estimate (~-78%)"
+        ]
+      },
+      "source": "scheduled_chunk",
+      "updated_at": "2026-12-08T12:11:23.934970+00:00"
+    },
+    "ZFCVINDIA": {
+      "symbol": "ZFCVINDIA",
+      "company_name": "ZF Commercial Vehicle Control Systems India Limited",
+      "sector": "Consumer Cyclical",
+      "industry": "Auto Parts",
+      "price": 2121.2,
+      "ratios": {
+        "pe": 46.538,
+        "pb": 6.2203,
+        "roe_pct": 14.23,
+        "debt_to_equity": 1.337,
+        "profit_margin_pct": 11.5
+      },
+      "growth": {
+        "revenue_cagr_pct": null,
+        "net_income_cagr_pct": null,
+        "margin_trend": "unknown",
+        "revenue_growth_consistency_pct": null,
+        "years_of_data": 0
+      },
+      "valuation": {
+        "dcf_fair_value": 1296.19,
+        "graham_number": 591.37,
+        "blended_fair_value": 943.78,
+        "estimated_upside_pct": -55.5,
+        "valuation_models_used": 2
+      },
+      "fundamental_score": {
+        "total": 46,
+        "rating": "🟡 HOLD",
+        "pillars": {
+          "valuation": 0,
+          "profitability": 10,
+          "stability": 11,
+          "growth": 25,
+          "valuation_upside": 0
+        },
+        "key_notes": [
+          "Healthy net margin (11.5%)",
+          "Strong liquidity position",
+          "Positive YoY revenue growth (33.1%)",
+          "Positive YoY earnings growth (18.0%)",
+          "Appears overvalued vs blended intrinsic estimate (~-56%)"
+        ]
+      },
+      "source": "scheduled_chunk",
+      "updated_at": "2026-12-08T12:11:23.935081+00:00"
+    },
+    "ZFSTEERING": {
+      "symbol": "ZFSTEERING",
+      "company_name": "ZF Steering Gear (India) Limited",
+      "sector": "Consumer Cyclical",
+      "industry": "Auto Parts",
+      "price": 727.5,
+      "ratios": {
+        "pe": 20.8035,
+        "pb": 1.3061,
+        "roe_pct": 6.04,
+        "debt_to_equity": 32.681,
+        "profit_margin_pct": 4.92
+      },
+      "growth": {
+        "revenue_cagr_pct": null,
+        "net_income_cagr_pct": null,
+        "margin_trend": "unknown",
+        "revenue_growth_consistency_pct": null,
+        "years_of_data": 0
+      },
+      "valuation": {
+        "dcf_fair_value": null,
+        "graham_number": 662.03,
+        "blended_fair_value": 662.03,
+        "estimated_upside_pct": -9.0,
+        "valuation_models_used": 1
+      },
+      "fundamental_score": {
+        "total": 41,
+        "rating": "🟠 WEAK",
+        "pillars": {
+          "valuation": 12,
+          "profitability": 0,
+          "stability": 11,
+          "growth": 12,
+          "valuation_upside": 6
+        },
+        "key_notes": [
+          "Trading near/below book value",
+          "Manageable debt level",
+          "Positive YoY revenue growth (53.0%)"
+        ]
+      },
+      "source": "scheduled_chunk",
+      "updated_at": "2026-12-08T12:11:23.935183+00:00"
+    },
+    "ZODIACLOTH": {
+      "symbol": "ZODIACLOTH",
+      "company_name": "Zodiac Clothing Company Limited",
+      "sector": "Consumer Cyclical",
+      "industry": "Apparel Manufacturing",
+      "price": 68.69,
+      "ratios": {
+        "pe": null,
+        "pb": 0.9937,
+        "roe_pct": -19.27,
+        "debt_to_equity": 61.93,
+        "profit_margin_pct": -22.25
+      },
+      "growth": {
+        "revenue_cagr_pct": null,
+        "net_income_cagr_pct": null,
+        "margin_trend": "unknown",
+        "revenue_growth_consistency_pct": null,
+        "years_of_data": 0
+      },
+      "valuation": {
+        "dcf_fair_value": 1.78,
+        "graham_number": null,
+        "blended_fair_value": null,
+        "estimated_upside_pct": null,
+        "valuation_models_used": 0
+      },
+      "fundamental_score": {
+        "total": 18,
+        "rating": "🔴 AVOID",
+        "pillars": {
+          "valuation": 7,
+          "profitability": 0,
+          "stability": 11,
+          "growth": 0,
+          "valuation_upside": 0
+        },
+        "key_notes": [
+          "Trading near/below book value",
+          "Manageable debt level",
+          "Insufficient data for intrinsic value estimate"
+        ]
+      },
+      "source": "scheduled_chunk",
+      "updated_at": "2026-12-08T12:11:23.935285+00:00"
+    },
+    "ZOTA": {
+      "symbol": "ZOTA",
+      "company_name": "Zota Health Care Limited",
+      "sector": "Healthcare",
+      "industry": "Biotechnology",
+      "price": 1354.9,
+      "ratios": {
+        "pe": null,
+        "pb": 7.5006,
+        "roe_pct": -24.09,
+        "debt_to_equity": 43.21,
+        "profit_margin_pct": -16.61
+      },
+      "growth": {
+        "revenue_cagr_pct": null,
+        "net_income_cagr_pct": null,
+        "margin_trend": "unknown",
+        "revenue_growth_consistency_pct": null,
+        "years_of_data": 0
+      },
+      "valuation": {
+        "dcf_fair_value": null,
+        "graham_number": null,
+        "blended_fair_value": null,
+        "estimated_upside_pct": null,
+        "valuation_models_used": 0
+      },
+      "fundamental_score": {
+        "total": 25,
+        "rating": "🔴 AVOID",
+        "pillars": {
+          "valuation": 0,
+          "profitability": 0,
+          "stability": 13,
+          "growth": 12,
+          "valuation_upside": 0
+        },
+        "key_notes": [
+          "Manageable debt level",
+          "Strong liquidity position",
+          "Positive YoY revenue growth (54.6%)",
+          "Insufficient data for intrinsic value estimate"
+        ]
+      },
+      "source": "scheduled_chunk",
+      "updated_at": "2026-12-08T12:11:23.935390+00:00"
+    },
+    "ZSARACOM": {
+      "symbol": "ZSARACOM",
+      "company_name": "Saraswati Commercial (India) Limited",
+      "sector": "Financial Services",
+      "industry": "Asset Management",
+      "price": 9108.0,
+      "ratios": {
+        "pe": 7.9745,
+        "pb": 0.8123,
+        "roe_pct": 10.81,
+        "debt_to_equity": 0.002,
+        "profit_margin_pct": 79.93
+      },
+      "growth": {
+        "revenue_cagr_pct": null,
+        "net_income_cagr_pct": null,
+        "margin_trend": "unknown",
+        "revenue_growth_consistency_pct": null,
+        "years_of_data": 0
+      },
+      "valuation": {
+        "dcf_fair_value": null,
+        "graham_number": 16974.67,
+        "blended_fair_value": 16974.67,
+        "estimated_upside_pct": 86.4,
+        "valuation_models_used": 1
+      },
+      "fundamental_score": {
+        "total": 60,
+        "rating": "🟢 BUY",
+        "pillars": {
+          "valuation": 20,
+          "profitability": 15,
+          "stability": 10,
+          "growth": 0,
+          "valuation_upside": 15
+        },
+        "key_notes": [
+          "Trading near/below book value",
+          "Attractive PEG ratio",
+          "High net margin (79.9%)",
+          "Leverage ratio not directly comparable (financial sector)",
+          "Significant estimated undervaluation (~86%)"
+        ]
+      },
+      "source": "scheduled_chunk",
+      "updated_at": "2026-12-08T12:11:23.935497+00:00"
+    },
+    "ZUARI": {
+      "symbol": "ZUARI",
+      "company_name": "Zuari Agro Chemicals Limited",
+      "sector": "Basic Materials",
+      "industry": "Agricultural Inputs",
+      "price": 185.64,
+      "ratios": {
+        "pe": 4.4722,
+        "pb": 0.311,
+        "roe_pct": 6.77,
+        "debt_to_equity": 27.537,
+        "profit_margin_pct": 11.04
+      },
+      "growth": {
+        "revenue_cagr_pct": null,
+        "net_income_cagr_pct": null,
+        "margin_trend": "unknown",
+        "revenue_growth_consistency_pct": null,
+        "years_of_data": 0
+      },
+      "valuation": {
+        "dcf_fair_value": 51.91,
+        "graham_number": 746.71,
+        "blended_fair_value": 399.31,
+        "estimated_upside_pct": 115.1,
+        "valuation_models_used": 2
+      },
+      "fundamental_score": {
+        "total": 51,
+        "rating": "🟡 HOLD",
+        "pillars": {
+          "valuation": 20,
+          "profitability": 4,
+          "stability": 12,
+          "growth": 0,
+          "valuation_upside": 15
+        },
+        "key_notes": [
+          "Trading near/below book value",
+          "Attractive PEG ratio",
+          "Healthy net margin (11.0%)",
+          "Very low debt",
+          "Significant estimated undervaluation (~115%)"
+        ]
+      },
+      "source": "scheduled_chunk",
+      "updated_at": "2026-12-08T12:11:23.935627+00:00"
+    },
+    "ZUARIIND": {
+      "symbol": "ZUARIIND",
+      "company_name": "Zuari Industries Limited",
+      "sector": "Industrials",
+      "industry": "Conglomerates",
+      "price": 235.12,
+      "ratios": {
+        "pe": 5.4288,
+        "pb": 0.1654,
+        "roe_pct": 2.86,
+        "debt_to_equity": 39.675,
+        "profit_margin_pct": 11.36
+      },
+      "growth": {
+        "revenue_cagr_pct": null,
+        "net_income_cagr_pct": null,
+        "margin_trend": "unknown",
+        "revenue_growth_consistency_pct": null,
+        "years_of_data": 0
+      },
+      "valuation": {
+        "dcf_fair_value": 299.72,
+        "graham_number": 1177.06,
+        "blended_fair_value": 738.39,
+        "estimated_upside_pct": 214.0,
+        "valuation_models_used": 2
+      },
+      "fundamental_score": {
+        "total": 72,
+        "rating": "🟢 BUY",
+        "pillars": {
+          "valuation": 20,
+          "profitability": 4,
+          "stability": 8,
+          "growth": 25,
+          "valuation_upside": 15
+        },
+        "key_notes": [
+          "Trading near/below book value",
+          "Attractive PEG ratio",
+          "Healthy net margin (11.4%)",
+          "Manageable debt level",
+          "Positive YoY revenue growth (14.8%)",
+          "Positive YoY earnings growth (12.4%)"
+        ]
+      },
+      "source": "scheduled_chunk",
+      "updated_at": "2026-12-08T12:11:23.935735+00:00"
+    },
+    "ZYDUSLIFE": {
+      "symbol": "ZYDUSLIFE",
+      "company_name": "Zydus Lifesciences Limited",
+      "sector": "Healthcare",
+      "industry": "Drug Manufacturers - Specialty & Generic",
+      "price": 1205.0,
+      "ratios": {
+        "pe": 28.7384,
+        "pb": 4.3202,
+        "roe_pct": 14.72,
+        "debt_to_equity": 46.059,
+        "profit_margin_pct": 13.82
+      },
+      "growth": {
+        "revenue_cagr_pct": null,
+        "net_income_cagr_pct": null,
+        "margin_trend": "unknown",
+        "revenue_growth_consistency_pct": null,
+        "years_of_data": 0
+      },
+      "valuation": {
+        "dcf_fair_value": null,
+        "graham_number": 512.98,
+        "blended_fair_value": 512.98,
+        "estimated_upside_pct": -57.4,
+        "valuation_models_used": 1
+      },
+      "fundamental_score": {
+        "total": 38,
+        "rating": "🟠 WEAK",
+        "pillars": {
+          "valuation": 5,
+          "profitability": 10,
+          "stability": 11,
+          "growth": 12,
+          "valuation_upside": 0
+        },
+        "key_notes": [
+          "Healthy net margin (13.8%)",
+          "Manageable debt level",
+          "Positive YoY revenue growth (29.2%)",
+          "Appears overvalued vs blended intrinsic estimate (~-57%)"
+        ]
+      },
+      "source": "scheduled_chunk",
+      "updated_at": "2026-12-08T12:11:23.935837+00:00"
+    },
+    "ZYDUSWELL": {
+      "symbol": "ZYDUSWELL",
+      "company_name": "Zydus Wellness Limited",
+      "sector": "Consumer Defensive",
+      "industry": "Packaged Foods",
+      "price": 455.35,
+      "ratios": {
+        "pe": 58.8308,
+        "pb": 2.4568,
+        "roe_pct": 4.24,
+        "debt_to_equity": 53.613,
+        "profit_margin_pct": 4.91
+      },
+      "growth": {
+        "revenue_cagr_pct": null,
+        "net_income_cagr_pct": null,
+        "margin_trend": "unknown",
+        "revenue_growth_consistency_pct": null,
+        "years_of_data": 0
+      },
+      "valuation": {
+        "dcf_fair_value": -16.59,
+        "graham_number": 179.66,
+        "blended_fair_value": 179.66,
+        "estimated_upside_pct": -60.5,
+        "valuation_models_used": 1
+      },
+      "fundamental_score": {
+        "total": 29,
+        "rating": "🔴 AVOID",
+        "pillars": {
+          "valuation": 4,
+          "profitability": 0,
+          "stability": 13,
+          "growth": 12,
+          "valuation_upside": 0
+        },
+        "key_notes": [
+          "Manageable debt level",
+          "Strong liquidity position",
+          "Positive YoY revenue growth (73.2%)",
+          "Appears overvalued vs blended intrinsic estimate (~-60%)"
+        ]
+      },
+      "source": "scheduled_chunk",
+      "updated_at": "2026-12-08T12:11:23.935946+00:00"
     }
   }
 }
