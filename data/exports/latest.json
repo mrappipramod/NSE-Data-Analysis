@@ -2,7 +2,7 @@
   "schema_version": "1.0",
   "generated_at": "2026-12-09T05:33:29.019328+00:00",
   "universe": "NSE_ALL_CHUNKED",
-  "stock_count": 376,
+  "stock_count": 377,
   "data_source": "yfinance (Yahoo Finance, unofficial)",
   "disclaimer": "Fundamental research data only, not investment advice. Scores and fair-value estimates are model outputs from limited public data. See README for methodology.",
   "stocks": {
@@ -17766,6 +17766,53 @@
       },
       "source": "manual_search",
       "updated_at": "2026-12-09T08:40:12.978361+00:00"
+    },
+    "GLENMARK": {
+      "symbol": "GLENMARK",
+      "company_name": "Glenmark Pharmaceuticals Limited",
+      "sector": "Healthcare",
+      "industry": "Drug Manufacturers - Specialty & Generic",
+      "price": 3006.0,
+      "ratios": {
+        "pe": 58.3123,
+        "pb": 7.5663,
+        "roe_pct": 13.96,
+        "debt_to_equity": 12.553,
+        "profit_margin_pct": 9.07
+      },
+      "growth": {
+        "revenue_cagr_pct": null,
+        "net_income_cagr_pct": null,
+        "margin_trend": "unknown",
+        "revenue_growth_consistency_pct": null,
+        "years_of_data": 0
+      },
+      "valuation": {
+        "dcf_fair_value": 1406.0,
+        "graham_number": 678.83,
+        "blended_fair_value": 1042.41,
+        "estimated_upside_pct": -65.3,
+        "valuation_models_used": 2
+      },
+      "fundamental_score": {
+        "total": 27,
+        "rating": "🔴 AVOID",
+        "pillars": {
+          "valuation": 0,
+          "profitability": 10,
+          "stability": 17,
+          "growth": 0,
+          "valuation_upside": 0
+        },
+        "key_notes": [
+          "Healthy net margin (9.1%)",
+          "Very low debt",
+          "Strong liquidity position",
+          "Appears overvalued vs blended intrinsic estimate (~-65%)"
+        ]
+      },
+      "source": "manual_search",
+      "updated_at": "2026-12-09T08:43:24.565109+00:00"
     }
   }
 }
