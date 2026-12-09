@@ -2,7 +2,7 @@
   "schema_version": "1.0",
   "generated_at": "2026-12-09T05:33:29.019328+00:00",
   "universe": "NSE_ALL_CHUNKED",
-  "stock_count": 375,
+  "stock_count": 376,
   "data_source": "yfinance (Yahoo Finance, unofficial)",
   "disclaimer": "Fundamental research data only, not investment advice. Scores and fair-value estimates are model outputs from limited public data. See README for methodology.",
   "stocks": {
@@ -17718,6 +17718,54 @@
       },
       "source": "scheduled_chunk",
       "updated_at": "2026-12-09T05:33:29.019304+00:00"
+    },
+    "SANSERA": {
+      "symbol": "SANSERA",
+      "company_name": "Sansera Engineering Limited",
+      "sector": "Consumer Cyclical",
+      "industry": "Auto Parts",
+      "price": 5388.3,
+      "ratios": {
+        "pe": 87.5435,
+        "pb": 10.1611,
+        "roe_pct": 12.56,
+        "debt_to_equity": 24.078,
+        "profit_margin_pct": 9.57
+      },
+      "growth": {
+        "revenue_cagr_pct": null,
+        "net_income_cagr_pct": null,
+        "margin_trend": "unknown",
+        "revenue_growth_consistency_pct": null,
+        "years_of_data": 0
+      },
+      "valuation": {
+        "dcf_fair_value": null,
+        "graham_number": 856.96,
+        "blended_fair_value": 856.96,
+        "estimated_upside_pct": -84.1,
+        "valuation_models_used": 1
+      },
+      "fundamental_score": {
+        "total": 50,
+        "rating": "🟡 HOLD",
+        "pillars": {
+          "valuation": 0,
+          "profitability": 10,
+          "stability": 15,
+          "growth": 25,
+          "valuation_upside": 0
+        },
+        "key_notes": [
+          "Healthy net margin (9.6%)",
+          "Very low debt",
+          "Positive YoY revenue growth (32.3%)",
+          "Positive YoY earnings growth (51.3%)",
+          "Appears overvalued vs blended intrinsic estimate (~-84%)"
+        ]
+      },
+      "source": "manual_search",
+      "updated_at": "2026-12-09T08:40:12.978361+00:00"
     }
   }
 }
