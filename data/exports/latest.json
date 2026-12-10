@@ -2,7 +2,7 @@
   "schema_version": "1.0",
   "generated_at": "2026-12-09T20:38:02.798021+00:00",
   "universe": "NSE_ALL_CHUNKED",
-  "stock_count": 668,
+  "stock_count": 669,
   "data_source": "yfinance (Yahoo Finance, unofficial)",
   "disclaimer": "Fundamental research data only, not investment advice. Scores and fair-value estimates are model outputs from limited public data. See README for methodology.",
   "stocks": {
@@ -31673,6 +31673,54 @@
       },
       "source": "manual_search",
       "updated_at": "2026-12-10T03:20:25.584683+00:00"
+    },
+    "MAHABANK": {
+      "symbol": "MAHABANK",
+      "company_name": "Bank of Maharashtra",
+      "sector": "Financial Services",
+      "industry": "Banks - Regional",
+      "price": 105.7,
+      "ratios": {
+        "pe": 10.0475,
+        "pb": 2.1749,
+        "roe_pct": 23.29,
+        "debt_to_equity": null,
+        "profit_margin_pct": 52.65
+      },
+      "growth": {
+        "revenue_cagr_pct": null,
+        "net_income_cagr_pct": null,
+        "margin_trend": "unknown",
+        "revenue_growth_consistency_pct": null,
+        "years_of_data": 0
+      },
+      "valuation": {
+        "dcf_fair_value": null,
+        "graham_number": 107.25,
+        "blended_fair_value": 107.25,
+        "estimated_upside_pct": 1.5,
+        "valuation_models_used": 1
+      },
+      "fundamental_score": {
+        "total": 68,
+        "rating": "🟢 BUY",
+        "pillars": {
+          "valuation": 17,
+          "profitability": 20,
+          "stability": 0,
+          "growth": 25,
+          "valuation_upside": 6
+        },
+        "key_notes": [
+          "Attractive PEG ratio",
+          "Excellent ROE (23.3%)",
+          "High net margin (52.7%)",
+          "Positive YoY revenue growth (32.7%)",
+          "Positive YoY earnings growth (28.1%)"
+        ]
+      },
+      "source": "manual_search",
+      "updated_at": "2026-12-10T03:20:58.676413+00:00"
     }
   }
 }
