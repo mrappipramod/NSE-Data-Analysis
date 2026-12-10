@@ -2,7 +2,7 @@
   "schema_version": "1.0",
   "generated_at": "2026-12-09T20:38:02.798021+00:00",
   "universe": "NSE_ALL_CHUNKED",
-  "stock_count": 667,
+  "stock_count": 668,
   "data_source": "yfinance (Yahoo Finance, unofficial)",
   "disclaimer": "Fundamental research data only, not investment advice. Scores and fair-value estimates are model outputs from limited public data. See README for methodology.",
   "stocks": {
@@ -31624,6 +31624,55 @@
       },
       "source": "scheduled_chunk",
       "updated_at": "2026-12-09T20:38:02.798003+00:00"
+    },
+    "GESHIP": {
+      "symbol": "GESHIP",
+      "company_name": "The Great Eastern Shipping Company Limited",
+      "sector": "Industrials",
+      "industry": "Marine Shipping",
+      "price": 1725.9,
+      "ratios": {
+        "pe": 5.7871,
+        "pb": 1.2984,
+        "roe_pct": 25.97,
+        "debt_to_equity": 4.399,
+        "profit_margin_pct": 65.26
+      },
+      "growth": {
+        "revenue_cagr_pct": null,
+        "net_income_cagr_pct": null,
+        "margin_trend": "unknown",
+        "revenue_growth_consistency_pct": null,
+        "years_of_data": 0
+      },
+      "valuation": {
+        "dcf_fair_value": 1262.58,
+        "graham_number": 2986.5,
+        "blended_fair_value": 2124.54,
+        "estimated_upside_pct": 23.1,
+        "valuation_models_used": 2
+      },
+      "fundamental_score": {
+        "total": 83,
+        "rating": "🟢 STRONG BUY",
+        "pillars": {
+          "valuation": 20,
+          "profitability": 20,
+          "stability": 8,
+          "growth": 25,
+          "valuation_upside": 10
+        },
+        "key_notes": [
+          "Trading near/below book value",
+          "Attractive PEG ratio",
+          "Excellent ROE (26.0%)",
+          "High net margin (65.3%)",
+          "High leverage",
+          "Strong liquidity position"
+        ]
+      },
+      "source": "manual_search",
+      "updated_at": "2026-12-10T03:20:25.584683+00:00"
     }
   }
 }
