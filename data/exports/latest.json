@@ -2,7 +2,7 @@
   "schema_version": "1.0",
   "generated_at": "2026-12-16T05:55:32.891667+00:00",
   "universe": "NSE_ALL_CHUNKED",
-  "stock_count": 525,
+  "stock_count": 526,
   "data_source": "yfinance (Yahoo Finance, unofficial)",
   "disclaimer": "Fundamental research data only, not investment advice. Scores and fair-value estimates are model outputs from limited public data. See README for methodology.",
   "stocks": {
@@ -25185,6 +25185,55 @@
       },
       "source": "scheduled_chunk",
       "updated_at": "2026-12-16T05:55:32.891641+00:00"
+    },
+    "MEDANTA": {
+      "symbol": "MEDANTA",
+      "company_name": "Global Health Limited",
+      "sector": "Healthcare",
+      "industry": "Medical Care Facilities",
+      "price": 1511.0,
+      "ratios": {
+        "pe": 64.9613,
+        "pb": 9.3938,
+        "roe_pct": 15.23,
+        "debt_to_equity": 31.147,
+        "profit_margin_pct": 12.24
+      },
+      "growth": {
+        "revenue_cagr_pct": null,
+        "net_income_cagr_pct": null,
+        "margin_trend": "unknown",
+        "revenue_growth_consistency_pct": null,
+        "years_of_data": 0
+      },
+      "valuation": {
+        "dcf_fair_value": null,
+        "graham_number": 290.14,
+        "blended_fair_value": 290.14,
+        "estimated_upside_pct": -80.8,
+        "valuation_models_used": 1
+      },
+      "fundamental_score": {
+        "total": 59,
+        "rating": "🟡 HOLD",
+        "pillars": {
+          "valuation": 5,
+          "profitability": 13,
+          "stability": 16,
+          "growth": 25,
+          "valuation_upside": 0
+        },
+        "key_notes": [
+          "Attractive PEG ratio",
+          "Strong ROE (15.2%)",
+          "Healthy net margin (12.2%)",
+          "Manageable debt level",
+          "Strong liquidity position",
+          "Positive YoY revenue growth (33.6%)"
+        ]
+      },
+      "source": "manual_search",
+      "updated_at": "2026-12-16T08:28:23.749123+00:00"
     }
   }
 }
