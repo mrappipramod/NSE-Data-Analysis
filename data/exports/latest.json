@@ -2,7 +2,7 @@
   "schema_version": "1.0",
   "generated_at": "2026-12-28T08:30:30.737835+00:00",
   "universe": "NSE_ALL_CHUNKED",
-  "stock_count": 2393,
+  "stock_count": 2394,
   "data_source": "yfinance (Yahoo Finance, unofficial)",
   "disclaimer": "Fundamental research data only, not investment advice. Scores and fair-value estimates are model outputs from limited public data. See README for methodology.",
   "stocks": {
@@ -115017,6 +115017,54 @@
       },
       "source": "scheduled_chunk",
       "updated_at": "2026-12-28T08:30:30.719826+00:00"
+    },
+    "EMBASSY": {
+      "symbol": "EMBASSY",
+      "company_name": "Embassy Office Parks REIT",
+      "sector": "Unknown",
+      "industry": "Unknown",
+      "price": 369.92,
+      "ratios": {
+        "pe": 35.8797,
+        "pb": 1.7028,
+        "roe_pct": 0.0,
+        "debt_to_equity": null,
+        "profit_margin_pct": 0.0
+      },
+      "growth": {
+        "revenue_cagr_pct": 10.2,
+        "net_income_cagr_pct": -12.5,
+        "margin_trend": "expanding",
+        "revenue_growth_consistency_pct": 100.0,
+        "years_of_data": 4
+      },
+      "valuation": {
+        "dcf_fair_value": 500.91,
+        "graham_number": null,
+        "blended_fair_value": 500.91,
+        "estimated_upside_pct": 35.4,
+        "valuation_models_used": 1
+      },
+      "fundamental_score": {
+        "total": 34,
+        "rating": "🟠 WEAK",
+        "pillars": {
+          "valuation": 4,
+          "profitability": 0,
+          "stability": 0,
+          "growth": 15,
+          "valuation_upside": 15
+        },
+        "key_notes": [
+          "Healthy revenue CAGR (10.2%)",
+          "Profit growth declining/negative",
+          "Consistent YoY growth",
+          "Margins expanding",
+          "Significant estimated undervaluation (~35%)"
+        ]
+      },
+      "source": "manual_search",
+      "updated_at": "2026-12-28T10:52:12.145717+00:00"
     }
   }
 }
